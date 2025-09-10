@@ -1,0 +1,35 @@
+.card {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  width: 220px;
+  color: #fff;
+}
+
+.img {
+  max-width: 150px;
+  max-height: 150px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #ccc;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin: 4px;
+}
+
+button:hover {
+  background: #0056b3;
+}
